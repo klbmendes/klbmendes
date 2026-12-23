@@ -1,16 +1,46 @@
-## Hi there 👋
 
-<!--
-**klbmendes/klbmendes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Karina! 
 
-Here are some ideas to get you started:
+### Computer Science Student | Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student at FURB (Universidade Regional de Blumenau), passionate about software development, database systems, and technology.
+
+Currently working with IT and software solutions, focusing on development, system integration, and data management.
+
+### Technologies & Tools
+
+**Languages**
+- Java
+- C#
+- VB.NET
+- JavaScript
+- TypeScript
+
+**Databases**
+- SQL Server
+- SAP HANA
+- MariaDB
+
+**Web Development**
+- HTML
+- CSS
+- Angular
+- Node.js
+
+**Tools**
+- Git & GitHub
+- Visual Studio
+- VS Code
+- IntelliJ IDEA
+- Power BI
+
+### Currently Learning
+- Software Architecture
+- API Development
+- Data Structures and Algorithms
+- Web Development
+
+### Connect with me
+
+- [LinkedIn](YOUR_LINKEDIN_URL)
+- [GitHub](https://github.com/YOUR_USERNAME)
